@@ -38,8 +38,8 @@
 - **Logs:** `splitscreen.log` (and `CoDWaW_d3d9.log`) in the game folder.
 - **Uninstall:** Remove `splitscreen.dll`, `d3d9.dll` (or restore backup), `dxvk.conf`, `D3D9.ini`, `subtitles_ru.txt`, `main\xbox_linear.cfg`, and `previews\`.
 - **Offline / LAN only:** Do not use on anti-cheat protected online servers.
-
----
+- 
+Found a bug or have a suggestion? Open an **Issue** in the `Issues` tab — screenshots and `splitscreen.log` are very helpful!
 
 # Русская версия
 
